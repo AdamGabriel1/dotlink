@@ -1,1 +1,9 @@
-dotlink
+bin/
+dist/
+*.test
+*.out
+coverage.out
+*.db
+*.db-wal
+*.db-shm
+.env
